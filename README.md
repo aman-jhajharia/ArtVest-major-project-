@@ -398,3 +398,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
    Engagement is calculated deterministically as $\text{Engagement Score} = \text{Likes} + \text{Comments} + \text{Saves}$. Top performing showcases are ordered deterministically by `engagementScore DESC`, then `publishedAt DESC`, with `id ASC` as an absolute tie-breaker, completely avoiding unexplainable "black-box" machine learning algorithms.
 
 
+
+<!-- Milestone Update: [2026-10-15T09:48:15+05:30] refactor(backend): streamline user route mounting and request validation -->
