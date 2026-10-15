@@ -400,3 +400,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 
 
 <!-- Milestone Update: [2026-10-15T09:48:15+05:30] refactor(backend): streamline user route mounting and request validation -->
+
+<!-- Milestone Update: [2026-10-15T13:22:05+05:30] style(frontend): polish form input feedback and error boundary states -->
