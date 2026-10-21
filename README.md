@@ -404,3 +404,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-10-15T13:22:05+05:30] style(frontend): polish form input feedback and error boundary states -->
 
 <!-- Milestone Update: [2026-10-21T13:12:45+05:30] refactor(creator): optimize profile completion calculation and cache checks -->
+
+<!-- Milestone Update: [2026-10-21T17:50:20+05:30] fix(media): correct media file URL resolution and CDN fallback handling -->
