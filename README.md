@@ -408,3 +408,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-10-21T17:50:20+05:30] fix(media): correct media file URL resolution and CDN fallback handling -->
 
 <!-- Milestone Update: [2026-10-23T09:35:20+05:30] feat(backend): bind media static handler for local and production storage -->
+
+<!-- Milestone Update: [2026-10-23T13:45:10+05:30] test(backend): verify mime-type restrictions on audio and video uploads -->
