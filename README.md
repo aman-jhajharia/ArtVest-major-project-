@@ -414,3 +414,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-10-23T17:35:40+05:30] refactor(feed): optimize cursor pagination SQL query efficiency -->
 
 <!-- Milestone Update: [2026-10-30T10:22:20+05:30] fix(explore): resolve URL query string synchronization when switching categories -->
+
+<!-- Milestone Update: [2026-10-30T15:08:45+05:30] fix(interactions): prevent duplicate like and save toggle race conditions -->
