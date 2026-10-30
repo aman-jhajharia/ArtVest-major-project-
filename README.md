@@ -412,3 +412,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-10-23T13:45:10+05:30] test(backend): verify mime-type restrictions on audio and video uploads -->
 
 <!-- Milestone Update: [2026-10-23T17:35:40+05:30] refactor(feed): optimize cursor pagination SQL query efficiency -->
+
+<!-- Milestone Update: [2026-10-30T10:22:20+05:30] fix(explore): resolve URL query string synchronization when switching categories -->
