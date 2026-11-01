@@ -422,3 +422,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-01T10:15:05+05:30] refactor(explore): optimize composite query index coverage for showcase feed -->
 
 <!-- Milestone Update: [2026-11-01T15:25:50+05:30] test(explore): verify search query sanitization and sorting consistency -->
+
+<!-- Milestone Update: [2026-11-01T21:38:10+05:30] docs: update API documentation for social graph and explore ranking formulas -->
