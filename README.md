@@ -426,3 +426,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-01T21:38:10+05:30] docs: update API documentation for social graph and explore ranking formulas -->
 
 <!-- Milestone Update: [2026-11-02T09:48:30+05:30] style(explore): improve filter badge contrast and mobile sidebar drawer -->
+
+<!-- Milestone Update: [2026-11-02T13:45:15+05:30] fix(frontend): handle empty results state gracefully on explore discovery -->
