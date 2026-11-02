@@ -424,3 +424,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-01T15:25:50+05:30] test(explore): verify search query sanitization and sorting consistency -->
 
 <!-- Milestone Update: [2026-11-01T21:38:10+05:30] docs: update API documentation for social graph and explore ranking formulas -->
+
+<!-- Milestone Update: [2026-11-02T09:48:30+05:30] style(explore): improve filter badge contrast and mobile sidebar drawer -->
