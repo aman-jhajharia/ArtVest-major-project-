@@ -428,3 +428,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-02T09:48:30+05:30] style(explore): improve filter badge contrast and mobile sidebar drawer -->
 
 <!-- Milestone Update: [2026-11-02T13:45:15+05:30] fix(frontend): handle empty results state gracefully on explore discovery -->
+
+<!-- Milestone Update: [2026-11-02T17:22:45+05:30] chore: finalize Wave 3 social interactions, search, and talent discovery -->
