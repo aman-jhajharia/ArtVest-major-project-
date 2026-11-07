@@ -432,3 +432,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-02T17:22:45+05:30] chore: finalize Wave 3 social interactions, search, and talent discovery -->
 
 <!-- Milestone Update: [2026-11-07T17:48:50+05:30] chore(backend): bind Express server to all network interfaces for containerization -->
+
+<!-- Milestone Update: [2026-11-07T22:22:10+05:30] fix(auth): harden production session cookie domain and sameSite policies -->
