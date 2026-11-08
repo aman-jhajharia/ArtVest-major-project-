@@ -434,3 +434,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-07T17:48:50+05:30] chore(backend): bind Express server to all network interfaces for containerization -->
 
 <!-- Milestone Update: [2026-11-07T22:22:10+05:30] fix(auth): harden production session cookie domain and sameSite policies -->
+
+<!-- Milestone Update: [2026-11-08T10:05:20+05:30] fix(media): optimize production media storage paths and cross-origin access -->
