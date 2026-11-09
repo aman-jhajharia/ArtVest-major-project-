@@ -440,3 +440,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-08T15:30:45+05:30] test(security): add regression checks for role-based route guard enforcement -->
 
 <!-- Milestone Update: [2026-11-09T13:15:10+05:30] fix(ui): resolve onboarding link redirect and wire hero call-to-actions -->
+
+<!-- Milestone Update: [2026-11-09T17:45:35+05:30] feat(auth): add 1-click demo persona logins for evaluator demonstration -->
