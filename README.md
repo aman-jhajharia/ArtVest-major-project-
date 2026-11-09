@@ -438,3 +438,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-08T10:05:20+05:30] fix(media): optimize production media storage paths and cross-origin access -->
 
 <!-- Milestone Update: [2026-11-08T15:30:45+05:30] test(security): add regression checks for role-based route guard enforcement -->
+
+<!-- Milestone Update: [2026-11-09T13:15:10+05:30] fix(ui): resolve onboarding link redirect and wire hero call-to-actions -->
