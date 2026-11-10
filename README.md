@@ -448,3 +448,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-10T10:12:25+05:30] refactor(frontend): simplify production login view with streamlined auth options -->
 
 <!-- Milestone Update: [2026-11-10T15:58:40+05:30] style(ui): polish user-facing badges, status tags, and typography -->
+
+<!-- Milestone Update: [2026-11-10T21:08:50+05:30] fix(creator): resolve dance and multidisciplinary profile metadata editing -->
