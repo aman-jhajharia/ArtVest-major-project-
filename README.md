@@ -444,3 +444,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-09T17:45:35+05:30] feat(auth): add 1-click demo persona logins for evaluator demonstration -->
 
 <!-- Milestone Update: [2026-11-09T22:32:40+05:30] fix(frontend): centralize API base URL resolution across local and cloud environments -->
+
+<!-- Milestone Update: [2026-11-10T10:12:25+05:30] refactor(frontend): simplify production login view with streamlined auth options -->
