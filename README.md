@@ -452,3 +452,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-10T21:08:50+05:30] fix(creator): resolve dance and multidisciplinary profile metadata editing -->
 
 <!-- Milestone Update: [2026-11-11T10:25:30+05:30] chore: finalize Wave 4 Creator Studio, notifications, and security readiness -->
+
+<!-- Milestone Update: [2026-11-11T21:50:25+05:30] feat(collaboration): define message payload validators and rate limits -->
