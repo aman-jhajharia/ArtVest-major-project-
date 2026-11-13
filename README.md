@@ -456,3 +456,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-11T21:50:25+05:30] feat(collaboration): define message payload validators and rate limits -->
 
 <!-- Milestone Update: [2026-11-12T09:42:15+05:30] feat(collaboration): implement chat message persistence and retrieval service -->
+
+<!-- Milestone Update: [2026-11-13T21:12:05+05:30] feat(frontend): add Collaborations route to AppSidebar navigation menu -->
