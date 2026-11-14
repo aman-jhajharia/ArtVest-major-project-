@@ -462,3 +462,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-14T09:55:10+05:30] feat(collaboration): enforce creator-to-creator participation authorization -->
 
 <!-- Milestone Update: [2026-11-14T13:22:45+05:30] feat(collaboration): prevent duplicate collaboration inquiries between peers -->
+
+<!-- Milestone Update: [2026-11-14T22:45:15+05:30] test(collaboration): verify message ordering, sender attribution, and unread flags -->
