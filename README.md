@@ -464,3 +464,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-14T13:22:45+05:30] feat(collaboration): prevent duplicate collaboration inquiries between peers -->
 
 <!-- Milestone Update: [2026-11-14T22:45:15+05:30] test(collaboration): verify message ordering, sender attribution, and unread flags -->
+
+<!-- Milestone Update: [2026-11-15T10:10:40+05:30] feat(frontend): display live collaboration inquiry status on PostCard elements -->
