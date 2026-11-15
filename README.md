@@ -466,3 +466,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-14T22:45:15+05:30] test(collaboration): verify message ordering, sender attribution, and unread flags -->
 
 <!-- Milestone Update: [2026-11-15T10:10:40+05:30] feat(frontend): display live collaboration inquiry status on PostCard elements -->
+
+<!-- Milestone Update: [2026-11-15T15:25:10+05:30] fix(collaboration): handle chat drawer scroll-to-bottom on new message arrival -->
