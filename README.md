@@ -472,3 +472,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-15T21:05:50+05:30] style(collaboration): polish message bubbles, timestamp formatting, and avatars -->
 
 <!-- Milestone Update: [2026-11-16T09:48:05+05:30] fix(collaboration): prevent inquiry submission to non-creator profiles -->
+
+<!-- Milestone Update: [2026-11-16T14:50:40+05:30] refactor(collaboration): optimize inquiry query with participant profile joins -->
