@@ -476,3 +476,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-16T14:50:40+05:30] refactor(collaboration): optimize inquiry query with participant profile joins -->
 
 <!-- Milestone Update: [2026-11-16T21:30:35+05:30] fix(collaboration): sanitize chat input against script injection and XSS -->
+
+<!-- Milestone Update: [2026-11-17T10:18:25+05:30] feat(collaboration): add real-time polling hook for inquiry updates -->
