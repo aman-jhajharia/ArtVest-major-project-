@@ -482,3 +482,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-17T14:18:05+05:30] style(collaboration): add empty states for when no collaboration inquiries exist -->
 
 <!-- Milestone Update: [2026-11-17T17:42:50+05:30] feat(collaboration): add visual indicators for accepted, pending, and declined proposals -->
+
+<!-- Milestone Update: [2026-11-17T22:15:30+05:30] fix(collaboration): correct active room selection state on mobile screen viewports -->
