@@ -480,3 +480,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-17T10:18:25+05:30] feat(collaboration): add real-time polling hook for inquiry updates -->
 
 <!-- Milestone Update: [2026-11-17T14:18:05+05:30] style(collaboration): add empty states for when no collaboration inquiries exist -->
+
+<!-- Milestone Update: [2026-11-17T17:42:50+05:30] feat(collaboration): add visual indicators for accepted, pending, and declined proposals -->
