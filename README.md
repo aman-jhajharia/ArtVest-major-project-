@@ -486,3 +486,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-17T22:15:30+05:30] fix(collaboration): correct active room selection state on mobile screen viewports -->
 
 <!-- Milestone Update: [2026-11-18T10:30:40+05:30] test(collaboration): execute end-to-end artist collaboration workflow integration test -->
+
+<!-- Milestone Update: [2026-11-18T15:40:10+05:30] docs(collaboration): document artist collaboration architecture and security boundaries -->
