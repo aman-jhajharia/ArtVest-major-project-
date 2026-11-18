@@ -488,3 +488,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-18T10:30:40+05:30] test(collaboration): execute end-to-end artist collaboration workflow integration test -->
 
 <!-- Milestone Update: [2026-11-18T15:40:10+05:30] docs(collaboration): document artist collaboration architecture and security boundaries -->
+
+<!-- Milestone Update: [2026-11-18T21:18:15+05:30] fix(collaboration): handle optimistic chat message rendering on slow network links -->
