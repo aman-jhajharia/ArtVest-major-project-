@@ -494,3 +494,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-19T09:38:50+05:30] chore: finalize Wave 5 collaboration chat, permissions, and test verification -->
 
 <!-- Milestone Update: [2026-11-22T13:42:15+05:30] feat(projects): enforce 500 AC investment multiples on project pledges -->
+
+<!-- Milestone Update: [2026-11-22T17:15:50+05:30] feat(wallet): implement escrow hold reservations for pending project rounds -->
