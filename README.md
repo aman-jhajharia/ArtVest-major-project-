@@ -504,3 +504,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-24T13:35:50+05:30] fix(wallet): prevent negative credit balances on concurrent project pledges -->
 
 <!-- Milestone Update: [2026-11-24T17:08:20+05:30] refactor(wallet): optimize escrow hold query performance with composite index -->
+
+<!-- Milestone Update: [2026-11-24T21:48:35+05:30] feat(frontend): integrate TrendingFeedTicker into main feed dashboard header -->
