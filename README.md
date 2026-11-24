@@ -500,3 +500,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-22T21:55:30+05:30] feat(projects): implement atomic settlement and automatic escrow refund mechanics -->
 
 <!-- Milestone Update: [2026-11-24T09:40:15+05:30] fix(projects): ensure escrow hold release updates backer wallet balances atomically -->
+
+<!-- Milestone Update: [2026-11-24T13:35:50+05:30] fix(wallet): prevent negative credit balances on concurrent project pledges -->
