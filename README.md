@@ -508,3 +508,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-24T21:48:35+05:30] feat(frontend): integrate TrendingFeedTicker into main feed dashboard header -->
 
 <!-- Milestone Update: [2026-11-25T10:15:25+05:30] feat(ui): redesign trending marquee with visual showcase cards and clean header -->
+
+<!-- Milestone Update: [2026-11-25T14:40:10+05:30] fix(projects): polish countdown timer animation and progress bar responsiveness -->
