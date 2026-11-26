@@ -514,3 +514,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-25T22:15:20+05:30] test: verify complete test suite pass across all 6 architectural waves -->
 
 <!-- Milestone Update: [2026-11-26T10:15:10+05:30] refactor(projects): enhance investment progress bar styling and fraction math -->
+
+<!-- Milestone Update: [2026-11-26T13:35:25+05:30] style(wallet): refine credit balance display badge and transaction chips -->
