@@ -516,3 +516,5 @@ Ties are broken deterministically using `profileCompletionScore DESC`, then `cre
 <!-- Milestone Update: [2026-11-26T10:15:10+05:30] refactor(projects): enhance investment progress bar styling and fraction math -->
 
 <!-- Milestone Update: [2026-11-26T13:35:25+05:30] style(wallet): refine credit balance display badge and transaction chips -->
+
+<!-- Milestone Update: [2026-11-26T16:12:40+05:30] docs: finalize platform README with project setup, viva guide, and features -->
